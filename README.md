@@ -1,5 +1,7 @@
 # 御镜批量资产
 
+[安装用户脚本](https://raw.githubusercontent.com/simisen/yuking-batch-assets/main/Yuking.user.js) · [MIT 开源许可证](LICENSE)
+
 适用于御镜 YUKING 画布的 Tampermonkey 用户脚本。支持批量创建图片节点、填写提示词、核价和限制并发。只在脚本中指定的御镜站点和画布路由工作。
 
 ## 使用
